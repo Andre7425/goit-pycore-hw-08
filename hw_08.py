@@ -2,11 +2,9 @@
 from collections import UserDict
 from datetime import datetime, date, timedelta
 import pickle  # Імпортуємо pickle для серіалізації
-
 # ----------------------------------------------------------------
 # --- БЛОК 1: Логіка класів (без змін) ---
 # ----------------------------------------------------------------
-
 class Field:
     def __init__(self, value):
         self.value = value
@@ -38,7 +36,7 @@ class Birthday(Field):
             super().__init__(date_obj)
         except ValueError:
             # Якщо формат неправильний, "прокидаємо" помилку
-            raise ValueError("Неправильний формат дати. Використовуйте ДД.ММ.РРРР")
+            raise ValueError("Неправильний формат дати. Used ДД.ММ.РРРР")
 
 
 class Record:
@@ -285,7 +283,6 @@ def main():
     # Завантажуємо книгу при старті
     book = load_data()
     print("Welcome to the assistant bot!")
-    
     while True:
         user_input = input("Enter a command: ")
 
